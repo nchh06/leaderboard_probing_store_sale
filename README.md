@@ -4,7 +4,7 @@ Dự báo cho cuộc thi [Store Sales – Time Series Forecasting](https://www.k
 
 ## Chọn file nộp
 
-CSV nằm trong [`submissions/`](submissions/), chia theo điểm `public_rmsle` trong [sổ điểm](submissions/store_sales_csv_scores.csv). Ví dụ, [`0.358xx/`](submissions/0.358xx/) chứa các bản đạt từ 0,35800 đến 0,35899. File chưa có điểm đối chiếu nằm trong [`unscored/`](submissions/unscored/). Đối chiếu `sha256` trước khi nộp; điểm trong tên file có thể là điểm của bản trước.
+Mở [sổ điểm](submissions/SCORES.md) và bấm tên file để xem CSV dự báo. Các file trong [`submissions/`](submissions/) được chia theo điểm, ví dụ [`0.358xx/`](submissions/0.358xx/) chứa các bản đạt từ 0,35800 đến 0,35899. File chưa có điểm nằm trong [`unscored/`](submissions/unscored/). Đối chiếu `sha256` trước khi nộp; điểm trong tên file có thể là điểm của bản trước.
 
 ```bash
 sha256sum submissions/0.358xx/submission_blend_035xxx_after_35818.csv
@@ -12,7 +12,9 @@ sha256sum submissions/0.358xx/submission_blend_035xxx_after_35818.csv
 
 Điểm tốt nhất: 0,35818. Hai file đồng điểm: [`submission_blend_035xxx_after_35818.csv`](submissions/0.358xx/submission_blend_035xxx_after_35818.csv) và [`submission_blend_035xxx_after_35819_six_ties.csv`](submissions/0.358xx/submission_blend_035xxx_after_35819_six_ties.csv).
 
-## Đọc sổ điểm
+## Sổ điểm CSV
+
+[Mở sổ điểm CSV](submissions/store_sales_csv_scores.csv).
 
 | Cột | Ý nghĩa |
 | --- | --- |
