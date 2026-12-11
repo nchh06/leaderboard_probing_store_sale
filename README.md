@@ -19,7 +19,8 @@ sha256sum submissions/0.358xx/submission_blend_035xxx_after_35818.csv
 | Cột | Ý nghĩa |
 | --- | --- |
 | `competition` | Mã cuộc thi Kaggle. |
-| `file_path`, `downloads_copy` | Đường dẫn tương đối từ `submissions/` nếu file có trong repo; tên file nếu chỉ có trong sổ điểm. |
+| `file_path` | Đường dẫn CSV từ `submissions/` hoặc tên ZIP nguồn. |
+| `downloads_copy` | Đường dẫn CSV trong repo, tính từ `submissions/`. |
 | `zip_member` | Tên file CSV trong ZIP. |
 | `public_rmsle` | Điểm RMSLE trên public leaderboard. |
 | `score_source` | Nguồn ghi nhận điểm. |
